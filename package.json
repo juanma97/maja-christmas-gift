@@ -1,0 +1,28 @@
+{
+  "name": "carta-para-maja",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "revisar": "tsx scripts/revisar.ts"
+  },
+  "dependencies": {
+    "@fontsource/courier-prime": "^6.0.0",
+    "@fontsource/eb-garamond": "^6.0.1",
+    "@fontsource/parisienne": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}
