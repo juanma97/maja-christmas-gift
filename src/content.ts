@@ -68,7 +68,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-01T09:00:00+01:00",
     titulo: "Primer dia del año",
     texto: `Y para empezar el año... un chiste!\n\n- ¿Qué le dice un jardinero a otro?\n- Disfrutemos mientras podamos.🤣\nFeliz año cariño 🥰`,
-    foto: "",
+    foto: "/fotos/dia-1.jpg",
     audio: "",
   },
   {
@@ -76,7 +76,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-02T09:00:00+01:00",
     titulo: "Propositos de año nuevo",
     texto: `Yo creo que ya es hora de retomar el ejercicio y la dieta, pero no te preocupes que yo te ayudaré a cumplirlos 💪.\n\nY si no, siempre podemos hacer trampa juntos guapisima 😚😏.`,
-    foto: "",
+    foto: "/fotos/dia-2.jpg",
     audio: "",
   },
   {
@@ -84,7 +84,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-03T09:00:00+01:00",
     titulo: "Mi ultimo dia de vacaciones",
     texto: `Llamame a la noche que te cuento como me fue en mi ultimo dia de vacaciones y te digo un secreto 🤫.`,
-    foto: "",
+    foto: "/fotos/dia-3.jpg",
     audio: "",
   },
   {
@@ -92,7 +92,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-04T09:00:00+01:00",
     titulo: "Nuestro primer dia de trabajo del año",
     texto: `Hoy es nuestro primer día de trabajo del año y estoy seguro de que será un gran día para ambos.\nMucho animo con la semana, recuerda que eres increible, hermosa y la mejor mujer del mundo❤️💼✨`,
-    foto: "",
+    foto: "/fotos/dia-4.jpg",
     audio: "",
   },
   {
@@ -100,7 +100,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-05T09:00:00+01:00",
     titulo: "Noche de reyes",
     texto: `En España seguimos con los regalos..., ¿te has portado bien este año?\nQuiza los reyes te traigan algo especial, pero si no, siempre puedes contar conmigo para hacerte feliz 😘.`,
-    foto: "",
+    foto: "/fotos/dia-5.jpg",
     audio: "",
   },
   {
@@ -108,7 +108,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-06T09:00:00+01:00",
     titulo: "Dia de reyes",
     texto: `Creo... que los reyes se han equivocado y te han dejado algo por Pedrezuela 😮\nTendre que esperar a que vuelvas para que lo abras.`,
-    foto: "",
+    foto: "/fotos/dia-6.jpg",
     audio: "",
   },
   {
@@ -116,7 +116,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-07T09:00:00+01:00",
     titulo: "¿Sabes que es lo que mas me gusta de ti?",
     texto: `Que eres la chica más increíble que he conocido y me haces sentir muy afortunado de tenerte en mi vida ❤️.`,
-    foto: "",
+    foto: "/fotos/dia-7.jpg",
     audio: "",
   },
   {
@@ -124,7 +124,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-08T09:00:00+01:00",
     titulo: "Por fin, ultimo finde sin vernos",
     texto: `No puedo esperar a que llegue el lunes para verte y abrazarte, pero mientras tanto, disfruta de tu último fin de semana sin mí 😘.`,
-    foto: "",
+    foto: "/fotos/dia-8.jpg",
     audio: "",
   },
   {
@@ -132,7 +132,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-09T09:00:00+01:00",
     titulo: "¿Ya tienes la maleta lista?",
     texto: `Espero que tengas todo listo para volver, porque Kira ya esta lista para verte de nuevo, guau, guau 🐶.\n\nYo también estoy deseando verte y abrazarte 😘.`,
-    foto: "",
+    foto: "/fotos/dia-9.jpg",
     audio: "",
   },
   {
@@ -141,7 +141,7 @@ export const SOBRES: SobreDiario[] = [
     fechaApertura: "2027-01-10T09:00:00+01:00",
     titulo: "Por fin vuelves ❤️",
     texto: `Se me han hecho eternos estos días sin ti, pero por fin vuelves y no puedo esperar a abrazarte y besarte 😘.\n\nQue tengas buen vuelo de regreso.`,
-    foto: "",
+    foto: "/fotos/dia-10.jpg",
     audio: "",
   },
 ];
@@ -149,7 +149,7 @@ export const SOBRES: SobreDiario[] = [
 /** El resumen final de recuerdo. */
 export const RECUERDO = {
   /** Frase tuya para la última diapositiva. Deja "" para quitarla. */
-  frase: `[EDITAR]`,
+  frase: `Gracias por estos días tan bonitos, me has hecho muy feliz ❤️`,
   /** Distancia en línea recta entre Madrid y Zagreb. */
   kilometros: 1701,
 };
