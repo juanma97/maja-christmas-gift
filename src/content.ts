@@ -54,7 +54,7 @@ export const CARTA: Carta = {
   titulo: "Feliz 2027 ❤️",
   saludo: "Bok Bok Maja",
   // Deja una línea en blanco entre párrafos
-  texto: `Hace casi 4 meses que nos conocemos y aunque parezca poco tiempo, has sido lo mejor que me ha pasado este año y en mucho tiempo.\nDeseo que el 2027 sea un gran año para ti, que tengas mucha salud tú y toda tu familia.\nEn cuanto al trabajo, que consigas todo lo que te propongas, eres la mejor y yo siempre estaré apoyándote.\nY respecto al amor... tranquila que conmigo vas a tener de sobra, no te preocupes 😉.\nCheers🥂 para que este sea nuestro primer fin de año de muchos más, pero el ultimo que pasemos separados.\n\nEspero que esta carta virtual te haga sonreír y te recuerde lo mucho que me importas.\nPienso en ti cada día ❤️`,
+  texto: `Hace casi 4 meses que nos conocemos y aunque parezca poco tiempo, has sido lo mejor que me ha pasado este año y en mucho tiempo.\nEres la mejor novia del universo.\nDeseo que el 2027 sea un gran año para ti, que tengas mucha salud tú y toda tu familia.\nEn cuanto al trabajo, que consigas todo lo que te propongas, eres la mejor y yo siempre estaré apoyándote.\nY respecto al amor... tranquila que conmigo vas a tener de sobra, no te preocupes 😉.\nCheers🥂 para que este sea nuestro primer fin de año de muchos más, pero el ultimo que pasemos separados.\n\nEspero que esta carta virtual te haga sonreír y te recuerde lo mucho que me importas.\nPienso en ti cada día ❤️`,
   despedida: "Te extraño mucho y estoy deseando verte pronto.",
   fotos: [
     // { archivo: "/fotos/ejemplo.jpg", pie: "", alt: "" },
