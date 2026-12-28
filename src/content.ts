@@ -44,7 +44,7 @@ export const FECHA_APERTURA = "2027-01-01T00:00:00+01:00";
 /** Lo que se ve en la portada. */
 export const PORTADA = {
   /** Texto escrito en el sobre. */
-  textoSobre: "Za Maja",
+  textoSobre: "Za Maju",
   /** Aviso al tocar el sobre antes de tiempo. */
   mensajeEspera: "No seas impaciente justo despues de fin de año podras abrirlo ;)",
 };
